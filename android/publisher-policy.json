@@ -1,0 +1,38 @@
+{
+  "policyVersion": "2026-04-19-phase0-v1",
+  "generatedAt": "2026-04-19T06:00:00Z",
+  "signingIdentity": "andrewkazavchinskyy-cell/mangaflow-phase0-policy-feed#root-v1",
+  "purpose": "MangaFlow Android hosted publisher policy",
+  "publishers": [
+    {
+      "publisherId": "andrewkazavchinskyy-cell",
+      "repository": "andrewkazavchinskyy-cell/mangaflow-phase0-public-artifacts",
+      "signingIdentity": "andrewkazavchinskyy-cell/mangaflow-phase0-public-artifacts#publisher-v1",
+      "signatureScheme": "PROVENANCE_V1",
+      "publicKeyDerBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEq5fiqzQ8SUyupJe5Hxg1ZjdCLEzUEd/oiFvvAwuYQGvfMmWvH7TTMR52ZDGsBHVVAq3bBbjCeBkxhe0XW8sZ1Q==",
+      "displayName": "MangaFlow Demo Publisher",
+      "supportUrl": "https://support.mangaflow.demo/public",
+      "status": "ACTIVE"
+    },
+    {
+      "publisherId": "andrewkazavchinskyy-cell-partner",
+      "repository": "andrewkazavchinskyy-cell/mangaflow-phase0-partner-public-artifacts",
+      "signingIdentity": "andrewkazavchinskyy-cell/mangaflow-phase0-partner-public-artifacts#publisher-v1",
+      "signatureScheme": "PROVENANCE_V1",
+      "publicKeyDerBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwAQXQIXZPhgcTKrc+wEJ30MhQrQmiNGCbmAM8Uuk5fnsgExykWPi9bO7qFpx4oj7MxzdlGWIr3/GjaIX2rcJgA==",
+      "displayName": "MangaFlow Partner Publisher",
+      "supportUrl": "https://support.mangaflow.demo/partner",
+      "status": "ACTIVE"
+    },
+    {
+      "publisherId": "andrewkazavchinskyy-cell-revoked",
+      "repository": "andrewkazavchinskyy-cell/mangaflow-phase0-revoked-public-artifacts",
+      "signingIdentity": "andrewkazavchinskyy-cell/mangaflow-phase0-revoked-public-artifacts#publisher-v1",
+      "signatureScheme": "PROVENANCE_V1",
+      "publicKeyDerBase64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEq5fiqzQ8SUyupJe5Hxg1ZjdCLEzUEd/oiFvvAwuYQGvfMmWvH7TTMR52ZDGsBHVVAq3bBbjCeBkxhe0XW8sZ1Q==",
+      "displayName": "Revoked Demo Publisher",
+      "supportUrl": "https://support.mangaflow.demo/revoked",
+      "status": "REVOKED"
+    }
+  ]
+}
